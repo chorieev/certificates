@@ -24,8 +24,8 @@ Every certificate here is real and can be checked. Click a title to open the fil
 
 ## 📫 Let's connect
 
-- LinkedIn: [your-profile](www.linkedin.com/in/chorieev)
-- GitHub: [@chorieev](https://github.com/chorieev)
+- LinkedIn: [chorieev](www.linkedin.com/in/chorieev)
+- GitHub: [chorieev](https://github.com/chorieev)
 
 ---
 
